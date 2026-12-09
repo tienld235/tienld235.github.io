@@ -1,7 +1,6 @@
 {
- "_doc": "Nhóm app thủ công (family: 'craft' trong PRODUCTS). langs = thứ tiếng CÓ TRONG APP (src/i18n của repo app) — app chỉ hiện với người dùng đúng thứ tiếng đó. tagline ≤ 70 ký tự, giọng thân thiện (không phải mô tả ASO). Sinh crafts.json: node tools/makeCraftsFeed.cjs",
+ "_doc": "Nhóm app thủ công (family: 'craft' trong PRODUCTS). Mọi app hiện cho MỌI người dùng (Tiên 09/12/2026: không lọc theo thứ tiếng — các app sẽ đồng bộ đủ 7 tiếng). tagline bắt buộc đủ 7 tiếng (en vi es pt id de fr), ≤ 70 ký tự, giọng thân thiện (không phải mô tả ASO). Sinh crafts.json: node tools/makeCraftsFeed.cjs",
  "crochet-pix": {
-  "langs": ["en", "vi", "es", "pt", "id", "de", "fr"],
   "tagline": {
    "en": "Turn any photo into a crochet chart, C2C or tapestry",
    "vi": "Biến ảnh thành chart móc len C2C hoặc tapestry",
@@ -13,27 +12,28 @@
   }
  },
  "pixel-quilt": {
-  "langs": ["en", "vi", "es", "de", "fr"],
   "tagline": {
    "en": "Photo to quilt pattern, with yardage and a cutting chart",
    "vi": "Mẫu chăn ghép vải từ ảnh, tính sẵn vải và bảng cắt",
    "es": "Patrón de patchwork desde una foto, con tela y plan de corte",
+   "pt": "Molde de patchwork a partir de uma foto, com tecido e plano de corte",
+   "id": "Pola quilt perca dari foto, lengkap kebutuhan kain dan pola potong",
    "de": "Quiltmuster aus Fotos, mit Stoffbedarf und Zuschnitt",
    "fr": "Un modèle patchwork depuis une photo, métrage et plan de coupe"
   }
  },
  "stringpix": {
-  "langs": ["en", "vi", "es", "pt", "id"],
   "tagline": {
    "en": "Turn a photo into string art, with a nail template to print",
    "vi": "Biến ảnh thành tranh chỉ căng đinh, có mẫu in đinh",
    "es": "Convierte una foto en arte con hilo y clavos, con plantilla",
    "pt": "Transforme uma foto em arte com linha e pregos, com molde",
-   "id": "Ubah foto jadi seni benang dan paku, lengkap dengan templat"
+   "id": "Ubah foto jadi seni benang dan paku, lengkap dengan templat",
+   "de": "Fadenbilder aus Fotos, mit Nagelvorlage zum Ausdrucken",
+   "fr": "Un tableau en fil tendu depuis une photo, gabarit de clous à imprimer"
   }
  },
  "beadpix": {
-  "langs": ["en", "vi", "es", "pt", "id", "de", "fr"],
   "tagline": {
    "en": "Fuse bead patterns from any photo, in real bead colors",
    "vi": "Mẫu hạt nhựa ủi từ ảnh, đúng màu hạt thật",
@@ -45,13 +45,14 @@
   }
  },
  "pricecraft": {
-  "langs": ["en", "vi", "es", "pt", "id"],
   "tagline": {
    "en": "Know what to charge for your handmade work",
    "vi": "Tính giá bán đồ handmade: vật liệu, công làm, phí sàn",
    "es": "Calcula el precio de venta de tus manualidades",
    "pt": "Calcule o preço de venda dos seus produtos artesanais",
-   "id": "Hitung harga jual produk handmade: bahan, tenaga, biaya"
+   "id": "Hitung harga jual produk handmade: bahan, tenaga, biaya",
+   "de": "Finde den richtigen Preis für deine Handarbeit",
+   "fr": "Fixe le bon prix de vente de tes créations faites main"
   }
  }
 }

@@ -3,8 +3,8 @@
 //
 //  Anh em của games.json (tools/makeGamesFeed.cjs) nhưng cho ỨNG DỤNG thủ công: Crochet Pix, Pixel Quilt, StringPix,
 //  BeadPix, PriceCraft… — app có `family: 'craft'` VÀ `live: true` (đã công khai trên Play) trong mảng PRODUCTS của
-//  index.html. Mô tả + danh sách thứ tiếng ở data/crafts.json (7 thứ tiếng; app chỉ hiện với người dùng có thứ tiếng
-//  nằm trong `langs` của nó — đưa người ta sang app không đọc được dễ bị chấm 1★).
+//  index.html. Mô tả ở data/crafts.json — BẮT BUỘC đủ 7 thứ tiếng: app hiện cho MỌI người dùng, không lọc theo thứ tiếng
+//  (Tiên chốt 09/12/2026 — mọi app thủ công sẽ đồng bộ đủ 7 tiếng).
 //
 //  Ra crafts.json ở gốc trang → https://tienld235.github.io/crafts.json. Mọi app thủ công tự tải file này mỗi lần mở app
 //  (Crochet Pix 1.0.10 đầu tiên, 09/12/2026). App mới lên công khai: bật `live: true` → chạy lệnh này → commit + push.
@@ -44,9 +44,7 @@ for (const p of PRODUCTS) {
     problems.push(`${p.slug}: chưa có mục trong data/crafts.json`);
     continue;
   }
-  const langs = (d.langs || []).filter((l) => ALL.includes(l));
-  if (!langs.includes('en')) problems.push(`${p.slug}: langs phải có en`);
-  for (const l of langs) {
+  for (const l of ALL) {
     const s = String((d.tagline || {})[l] || '').trim();
     if (!s) problems.push(`${p.slug}.${l}: thiếu mô tả`);
     if (len(s) > 70) problems.push(`${p.slug}.${l}: ${len(s)} ký tự — quá 70`);
@@ -60,8 +58,8 @@ for (const p of PRODUCTS) {
   }
   const iconV = crypto.createHash('sha1').update(fs.readFileSync(iconFile)).digest('hex').slice(0, 8);
   const tagline = {};
-  for (const l of langs) tagline[l] = String(d.tagline[l]).trim();
-  apps.push({ slug: p.slug, pkg: p.pkg, title: p.title, langs, tagline, icon: iconRel, iconV });
+  for (const l of ALL) tagline[l] = String(d.tagline[l]).trim();
+  apps.push({ slug: p.slug, pkg: p.pkg, title: p.title, tagline, icon: iconRel, iconV });
 }
 if (problems.length) {
   console.error('LỖI:\n  ' + problems.join('\n  '));
@@ -83,4 +81,4 @@ if (!v) {
 fs.writeFileSync(out, JSON.stringify({ v, hash, apps }, null, 1) + '\n');
 const waiting = PRODUCTS.filter((p) => p.family === 'craft' && p.live !== true).map((p) => p.slug);
 console.log(`crafts.json: ${apps.length} app công khai, v ${v}` + (waiting.length ? ` · chờ công khai: ${waiting.join(', ')}` : ''));
-for (const a of apps) console.log(`  ${a.slug.padEnd(14)} ${a.pkg.padEnd(24)} ${a.langs.join(' ')}`);
+for (const a of apps) console.log(`  ${a.slug.padEnd(14)} ${a.pkg}`);

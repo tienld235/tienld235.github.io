@@ -1,20 +1,11 @@
 {
- "v": 202612091612,
- "hash": "554ce1b183c2",
+ "v": 202612091749,
+ "hash": "b18fe7f587fd",
  "apps": [
   {
    "slug": "crochet-pix",
    "pkg": "com.tien.crochetpix",
    "title": "Crochet Pix",
-   "langs": [
-    "en",
-    "vi",
-    "es",
-    "pt",
-    "id",
-    "de",
-    "fr"
-   ],
    "tagline": {
     "en": "Turn any photo into a crochet chart, C2C or tapestry",
     "vi": "Biến ảnh thành chart móc len C2C hoặc tapestry",
