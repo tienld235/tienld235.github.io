@@ -1,0 +1,57 @@
+{
+ "_doc": "Nhóm app thủ công (family: 'craft' trong PRODUCTS). langs = thứ tiếng CÓ TRONG APP (src/i18n của repo app) — app chỉ hiện với người dùng đúng thứ tiếng đó. tagline ≤ 70 ký tự, giọng thân thiện (không phải mô tả ASO). Sinh crafts.json: node tools/makeCraftsFeed.cjs",
+ "crochet-pix": {
+  "langs": ["en", "vi", "es", "pt", "id", "de", "fr"],
+  "tagline": {
+   "en": "Turn any photo into a crochet chart, C2C or tapestry",
+   "vi": "Biến ảnh thành chart móc len C2C hoặc tapestry",
+   "es": "Convierte una foto en un gráfico de ganchillo C2C o tapestry",
+   "pt": "Transforme uma foto em gráfico de crochê C2C ou tapestry",
+   "id": "Ubah foto jadi pola rajut crochet C2C atau tapestry",
+   "de": "Häkelvorlagen aus jedem Foto, C2C oder Tapestry",
+   "fr": "Une grille de crochet C2C ou tapestry à partir d’une photo"
+  }
+ },
+ "pixel-quilt": {
+  "langs": ["en", "vi", "es", "de", "fr"],
+  "tagline": {
+   "en": "Photo to quilt pattern, with yardage and a cutting chart",
+   "vi": "Mẫu chăn ghép vải từ ảnh, tính sẵn vải và bảng cắt",
+   "es": "Patrón de patchwork desde una foto, con tela y plan de corte",
+   "de": "Quiltmuster aus Fotos, mit Stoffbedarf und Zuschnitt",
+   "fr": "Un modèle patchwork depuis une photo, métrage et plan de coupe"
+  }
+ },
+ "stringpix": {
+  "langs": ["en", "vi", "es", "pt", "id"],
+  "tagline": {
+   "en": "Turn a photo into string art, with a nail template to print",
+   "vi": "Biến ảnh thành tranh chỉ căng đinh, có mẫu in đinh",
+   "es": "Convierte una foto en arte con hilo y clavos, con plantilla",
+   "pt": "Transforme uma foto em arte com linha e pregos, com molde",
+   "id": "Ubah foto jadi seni benang dan paku, lengkap dengan templat"
+  }
+ },
+ "beadpix": {
+  "langs": ["en", "vi", "es", "pt", "id", "de", "fr"],
+  "tagline": {
+   "en": "Fuse bead patterns from any photo, in real bead colors",
+   "vi": "Mẫu hạt nhựa ủi từ ảnh, đúng màu hạt thật",
+   "es": "Plantillas de cuentas para planchar desde una foto",
+   "pt": "Moldes de miçangas de passar ferro a partir de uma foto",
+   "id": "Pola manik setrika dari foto apa saja, warna manik asli",
+   "de": "Bügelperlen-Vorlagen aus Fotos, in echten Perlenfarben",
+   "fr": "Des modèles de perles à repasser à partir d’une photo"
+  }
+ },
+ "pricecraft": {
+  "langs": ["en", "vi", "es", "pt", "id"],
+  "tagline": {
+   "en": "Know what to charge for your handmade work",
+   "vi": "Tính giá bán đồ handmade: vật liệu, công làm, phí sàn",
+   "es": "Calcula el precio de venta de tus manualidades",
+   "pt": "Calcule o preço de venda dos seus produtos artesanais",
+   "id": "Hitung harga jual produk handmade: bahan, tenaga, biaya"
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "v": 202612091612,
+ "hash": "554ce1b183c2",
+ "apps": [
+  {
+   "slug": "crochet-pix",
+   "pkg": "com.tien.crochetpix",
+   "title": "Crochet Pix",
+   "langs": [
+    "en",
+    "vi",
+    "es",
+    "pt",
+    "id",
+    "de",
+    "fr"
+   ],
+   "tagline": {
+    "en": "Turn any photo into a crochet chart, C2C or tapestry",
+    "vi": "Biến ảnh thành chart móc len C2C hoặc tapestry",
+    "es": "Convierte una foto en un gráfico de ganchillo C2C o tapestry",
+    "pt": "Transforme uma foto em gráfico de crochê C2C ou tapestry",
+    "id": "Ubah foto jadi pola rajut crochet C2C atau tapestry",
+    "de": "Häkelvorlagen aus jedem Foto, C2C oder Tapestry",
+    "fr": "Une grille de crochet C2C ou tapestry à partir d’une photo"
+   },
+   "icon": "assets/crochet-pix-icon.webp",
+   "iconV": "ba682267"
+  }
+ ]
+}
