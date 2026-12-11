@@ -1,7 +1,23 @@
 {
- "v": 202611250211,
- "hash": "1b5ac4eb1fd4",
+ "v": 202612111455,
+ "hash": "16d18bc7a515",
  "games": [
+  {
+   "slug": "yummy-loop",
+   "pkg": "com.tien.yummyloop",
+   "kind": "game",
+   "title": "Yummy Loop",
+   "genre": "Puzzle",
+   "tagline": {
+    "en": "Color pixel puzzle: send hungry gummy frogs around the loop to eat candy art!",
+    "vi": "Game ếch ăn kẹo: gửi ếch kẹo dẻo chạy vòng ray, lè lưỡi ăn sạch tranh pixel!",
+    "es": "Puzzle pixel art de colores: ¡manda ranitas de gominola a comerse cada dulce!",
+    "pt": "Puzzle pixel art colorido: mande sapinhos de goma pelo trilho comer os doces!",
+    "id": "Game puzzle pixel lucu: katak makan permen di rel sampai gambarnya habis!"
+   },
+   "icon": "assets/yummy-loop-icon.webp",
+   "iconV": "1121c353"
+  },
   {
    "slug": "sticker-blocks",
    "pkg": "com.tien.stickerblocks",
