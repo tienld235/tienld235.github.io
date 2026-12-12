@@ -44,6 +44,17 @@
    "fr": "Des modèles de perles à repasser à partir d’une photo"
   }
  },
+ "stitchpix": {
+  "tagline": {
+   "en": "Cross stitch charts from any photo, with a thread list",
+   "vi": "Biến ảnh thành mẫu thêu chữ thập, kèm danh sách chỉ",
+   "es": "Patrones de punto de cruz desde una foto, con lista de hilos",
+   "pt": "Gráficos de ponto cruz a partir de uma foto, com lista de linhas",
+   "id": "Pola kristik dari foto apa saja, lengkap daftar benang",
+   "de": "Kreuzstichvorlagen aus Fotos, mit passender Garnliste",
+   "fr": "Une grille de point de croix depuis une photo, avec liste de fils"
+  }
+ },
  "pricecraft": {
   "tagline": {
    "en": "Know what to charge for your handmade work",
