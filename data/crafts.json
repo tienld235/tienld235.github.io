@@ -65,5 +65,16 @@
    "de": "Finde den richtigen Preis für deine Handarbeit",
    "fr": "Fixe le bon prix de vente de tes créations faites main"
   }
+ },
+ "origaminook": {
+  "tagline": {
+   "en": "Learn origami step by step, with paper that folds in 3D",
+   "vi": "Học gấp origami từng bước, xem giấy tự gấp 3D",
+   "es": "Aprende origami paso a paso con papel que se pliega en 3D",
+   "pt": "Aprenda origami passo a passo com papel que se dobra em 3D",
+   "id": "Belajar origami langkah demi langkah dengan lipatan 3D",
+   "de": "Origami Schritt für Schritt, jede Faltung in 3D gezeigt",
+   "fr": "L’origami pas à pas, avec un papier qui se plie en 3D"
+  }
  }
 }
