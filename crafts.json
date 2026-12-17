@@ -1,6 +1,6 @@
 {
- "v": 202612111455,
- "hash": "f217999a7820",
+ "v": 202612171042,
+ "hash": "c81c4cead3f4",
  "apps": [
   {
    "slug": "pixel-quilt",
@@ -32,7 +32,7 @@
     "fr": "Une grille de crochet C2C ou tapestry à partir d’une photo"
    },
    "icon": "assets/crochet-pix-icon.webp",
-   "iconV": "ba682267"
+   "iconV": "c2d7f5e3"
   }
  ]
 }
