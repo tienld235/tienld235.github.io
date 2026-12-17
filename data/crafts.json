@@ -76,5 +76,16 @@
    "de": "Origami Schritt für Schritt, jede Faltung in 3D gezeigt",
    "fr": "L’origami pas à pas, avec un papier qui se plie en 3D"
   }
+ },
+ "braceletpix": {
+  "tagline": {
+   "en": "Friendship bracelets knot by knot, with names and drawings",
+   "vi": "Tết vòng tay chỉ từng nút, có vòng tên và tự vẽ mẫu",
+   "es": "Pulseras de hilo nudo a nudo, con nombres y dibujos",
+   "pt": "Pulseiras de linha nó por nó, com nomes e desenhos",
+   "id": "Gelang tali simpul demi simpul, bisa nama dan gambar",
+   "de": "Freundschaftsbänder Knoten für Knoten, auch mit Namen",
+   "fr": "Bracelets brésiliens nœud par nœud, prénoms et dessins"
+  }
  }
 }
