@@ -1,7 +1,23 @@
 {
- "v": 202612171042,
- "hash": "c81c4cead3f4",
+ "v": 202612180858,
+ "hash": "8eca6a3d4e73",
  "apps": [
+  {
+   "slug": "beadpix",
+   "pkg": "com.tien.beadpix",
+   "title": "BeadPix",
+   "tagline": {
+    "en": "Fuse bead patterns from any photo, in real bead colors",
+    "vi": "Mẫu hạt nhựa ủi từ ảnh, đúng màu hạt thật",
+    "es": "Plantillas de cuentas para planchar desde una foto",
+    "pt": "Moldes de miçangas de passar ferro a partir de uma foto",
+    "id": "Pola manik setrika dari foto apa saja, warna manik asli",
+    "de": "Bügelperlen-Vorlagen aus Fotos, in echten Perlenfarben",
+    "fr": "Des modèles de perles à repasser à partir d’une photo"
+   },
+   "icon": "assets/beadpix-icon.webp",
+   "iconV": "df7200e8"
+  },
   {
    "slug": "pixel-quilt",
    "pkg": "com.tien.pixelquilt",
