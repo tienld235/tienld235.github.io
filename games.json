@@ -1,7 +1,23 @@
 {
- "v": 202612111455,
- "hash": "16d18bc7a515",
+ "v": 202612182358,
+ "hash": "27fa04791164",
  "games": [
+  {
+   "slug": "screw-safari",
+   "pkg": "com.tien.screwsafari",
+   "kind": "game",
+   "title": "Screw Safari",
+   "genre": "Puzzle",
+   "tagline": {
+    "en": "Unscrew pins in a nuts & bolts screw puzzle and rescue 40 rare wild animals!",
+    "vi": "Game giải đố tháo ốc vít: xếp ốc vào hộp, giải cứu 40 loài thú hoang quý hiếm!",
+    "es": "Puzle de tuercas y tornillos: desenrosca y rescata a 40 animales salvajes",
+    "pt": "Quebra-cabeça de porcas e parafusos: desparafuse e resgate 40 animais raros!",
+    "id": "Puzzle sekrup, mur dan baut: buka sekrup dan selamatkan 40 hewan liar langka!"
+   },
+   "icon": "assets/screw-safari-icon.webp",
+   "iconV": "d826bb3f"
+  },
   {
    "slug": "yummy-loop",
    "pkg": "com.tien.yummyloop",
