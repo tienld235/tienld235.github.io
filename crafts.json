@@ -1,6 +1,6 @@
 {
- "v": 202612180858,
- "hash": "8eca6a3d4e73",
+ "v": 202612191332,
+ "hash": "dfed31a7cc50",
  "apps": [
   {
    "slug": "beadpix",
@@ -32,7 +32,7 @@
     "fr": "Un modèle patchwork depuis une photo, métrage et plan de coupe"
    },
    "icon": "assets/pixel-quilt-icon.webp",
-   "iconV": "e6e4c332"
+   "iconV": "db4934b5"
   },
   {
    "slug": "crochet-pix",
