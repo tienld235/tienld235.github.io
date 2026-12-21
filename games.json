@@ -1,7 +1,23 @@
 {
- "v": 202612190007,
- "hash": "58ec2a1f3d69",
+ "v": 202612211751,
+ "hash": "45a114a11454",
  "games": [
+  {
+   "slug": "hover-rush",
+   "pkg": "com.tien.hoverrush",
+   "kind": "game",
+   "title": "Hover Rush",
+   "genre": "Arcade",
+   "tagline": {
+    "en": "Flying car game: dodge traffic, spread wings, turn your car into a super robot!",
+    "vi": "Game đua xe bay: lách dòng xe, bung cánh, ô tô biến hình thành siêu rô bốt!",
+    "es": "Juego de coches voladores: despliega alas y transforma tu coche en superrobot.",
+    "pt": "Jogo de carro voador: abra as asas e transforme seu carro em um super robô!",
+    "id": "Game balap mobil terbang: buka sayap, ubah mobilmu jadi robot super!"
+   },
+   "icon": "assets/hover-rush-icon.webp",
+   "iconV": "b92f57e3"
+  },
   {
    "slug": "screw-safari",
    "pkg": "com.tien.screwsafari",
