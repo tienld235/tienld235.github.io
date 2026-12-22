@@ -1,7 +1,23 @@
 {
- "v": 202612191332,
- "hash": "dfed31a7cc50",
+ "v": 202612220916,
+ "hash": "1681aaa24e63",
  "apps": [
+  {
+   "slug": "pricecraft",
+   "pkg": "com.tien.pricecraft",
+   "title": "PriceCraft",
+   "tagline": {
+    "en": "Know what to charge for your handmade work",
+    "vi": "Tính giá bán đồ handmade: vật liệu, công làm, phí sàn",
+    "es": "Calcula el precio de venta de tus manualidades",
+    "pt": "Calcule o preço de venda dos seus produtos artesanais",
+    "id": "Hitung harga jual produk handmade: bahan, tenaga, biaya",
+    "de": "Finde den richtigen Preis für deine Handarbeit",
+    "fr": "Fixe le bon prix de vente de tes créations faites main"
+   },
+   "icon": "assets/pricecraft-icon.webp",
+   "iconV": "99de26ee"
+  },
   {
    "slug": "beadpix",
    "pkg": "com.tien.beadpix",
