@@ -1,6 +1,6 @@
 {
- "v": 202612221343,
- "hash": "0d5fdf9f511f",
+ "v": 202612251104,
+ "hash": "9bd29ec6fe79",
  "apps": [
   {
    "slug": "pricecraft",
@@ -32,7 +32,7 @@
     "fr": "Des modèles de perles à repasser à partir d’une photo"
    },
    "icon": "assets/beadpix-icon.webp",
-   "iconV": "cabb3092"
+   "iconV": "b15d3052"
   },
   {
    "slug": "pixel-quilt",
