@@ -1,6 +1,6 @@
 {
- "v": 202612251104,
- "hash": "9bd29ec6fe79",
+ "v": 202612281921,
+ "hash": "59c1a1e5f9f1",
  "apps": [
   {
    "slug": "pricecraft",
@@ -33,6 +33,22 @@
    },
    "icon": "assets/beadpix-icon.webp",
    "iconV": "b15d3052"
+  },
+  {
+   "slug": "stringpix",
+   "pkg": "com.tien.stringpix",
+   "title": "String Nook",
+   "tagline": {
+    "en": "Turn a photo into string art, with a nail template to print",
+    "vi": "Biến ảnh thành tranh chỉ căng đinh, có mẫu in đinh",
+    "es": "Convierte una foto en arte con hilo y clavos, con plantilla",
+    "pt": "Transforme uma foto em arte com linha e pregos, com molde",
+    "id": "Ubah foto jadi seni benang dan paku, lengkap dengan templat",
+    "de": "Fadenbilder aus Fotos, mit Nagelvorlage zum Ausdrucken",
+    "fr": "Un tableau en fil tendu depuis une photo, gabarit de clous à imprimer"
+   },
+   "icon": "assets/stringpix-icon.webp",
+   "iconV": "14141c2d"
   },
   {
    "slug": "pixel-quilt",
