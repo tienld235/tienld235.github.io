@@ -1,7 +1,39 @@
 {
- "v": 202612251550,
- "hash": "cf836a33c581",
+ "v": 202612290750,
+ "hash": "0cd5d4dbf64b",
  "games": [
+  {
+   "slug": "pick-one",
+   "pkg": "com.tien.pickone",
+   "kind": "game",
+   "title": "Pick One",
+   "genre": "Arcade",
+   "tagline": {
+    "en": "Outfit tower obby in 3D: jump, pick 1 of 3 gates and wear the new look at once!",
+    "vi": "Game obby thay đồ 3D: leo tháp, chọn 1 trong 3 cửa và mặc ngay bộ đồ mới!",
+    "es": "Torre obby de moda en 3D: salta, elige 1 de 3 puertas y estrena look al instante",
+    "pt": "Torre obby de moda em 3D: pule, escolha 1 de 3 portas e vista o look na hora!",
+    "id": "Game obby ganti baju 3D: lompat, pilih 1 dari 3 pintu, langsung pakai bajunya!"
+   },
+   "icon": "assets/pick-one-icon.webp",
+   "iconV": "510969d6"
+  },
+  {
+   "slug": "curio-dig",
+   "pkg": "com.tien.curiodig",
+   "kind": "game",
+   "title": "Curio Dig",
+   "genre": "Puzzle",
+   "tagline": {
+    "en": "Dig up fossils, gems and meteorites, clean each find in 3D, build your museum.",
+    "vi": "Đào hoá thạch, đá quý, thiên thạch, lau sạch từng món 3D và xây bảo tàng riêng.",
+    "es": "Excava fósiles, gemas y meteoritos, limpia cada hallazgo en 3D y arma tu museo.",
+    "pt": "Escave fósseis, gemas e meteoritos, limpe cada achado em 3D e monte seu museu.",
+    "id": "Gali fosil, permata dan meteorit, bersihkan tiap temuan 3D, bangun museummu."
+   },
+   "icon": "assets/curio-dig-icon.webp",
+   "iconV": "bc00fad5"
+  },
   {
    "slug": "hover-rush",
    "pkg": "com.tien.hoverrush",
