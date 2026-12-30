@@ -1,7 +1,23 @@
 {
- "v": 202612281921,
- "hash": "59c1a1e5f9f1",
+ "v": 202612310044,
+ "hash": "6cb14b21447f",
  "apps": [
+  {
+   "slug": "stitchpix",
+   "pkg": "com.tien.stitchpix",
+   "title": "Stitchfolk",
+   "tagline": {
+    "en": "Cross stitch charts from any photo, with a thread list",
+    "vi": "Biến ảnh thành mẫu thêu chữ thập, kèm danh sách chỉ",
+    "es": "Patrones de punto de cruz desde una foto, con lista de hilos",
+    "pt": "Gráficos de ponto cruz a partir de uma foto, com lista de linhas",
+    "id": "Pola kristik dari foto apa saja, lengkap daftar benang",
+    "de": "Kreuzstichvorlagen aus Fotos, mit passender Garnliste",
+    "fr": "Une grille de point de croix depuis une photo, avec liste de fils"
+   },
+   "icon": "assets/stitchpix-icon.webp",
+   "iconV": "41792853"
+  },
   {
    "slug": "pricecraft",
    "pkg": "com.tien.pricecraft",
