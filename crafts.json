@@ -1,7 +1,23 @@
 {
- "v": 202612311428,
- "hash": "eab93dd2309e",
+ "v": 202701022147,
+ "hash": "07ec6f99c08c",
  "apps": [
+  {
+   "slug": "braceletpix",
+   "pkg": "com.tien.braceletpix",
+   "title": "Knotbee",
+   "tagline": {
+    "en": "Friendship bracelets knot by knot, with names and drawings",
+    "vi": "Tết vòng tay chỉ từng nút, có vòng tên và tự vẽ mẫu",
+    "es": "Pulseras de hilo nudo a nudo, con nombres y dibujos",
+    "pt": "Pulseiras de linha nó por nó, com nomes e desenhos",
+    "id": "Gelang tali simpul demi simpul, bisa nama dan gambar",
+    "de": "Freundschaftsbänder Knoten für Knoten, auch mit Namen",
+    "fr": "Bracelets brésiliens nœud par nœud, prénoms et dessins"
+   },
+   "icon": "assets/braceletpix-icon.webp",
+   "iconV": "37c742ca"
+  },
   {
    "slug": "origaminook",
    "pkg": "com.tien.origaminook",

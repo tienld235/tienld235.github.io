@@ -1,7 +1,23 @@
 {
- "v": 202612290750,
- "hash": "0cd5d4dbf64b",
+ "v": 202701022149,
+ "hash": "7dfcf4a563eb",
  "games": [
+  {
+   "slug": "whospy",
+   "pkg": "com.tien.whospy",
+   "kind": "game",
+   "title": "Whospy",
+   "genre": "Word",
+   "tagline": {
+    "en": "Imposter word game with a questions mode: 3 to 20 friends, one phone, offline.",
+    "vi": "Ai là gián điệp? Game đoán từ cho 3 tới 20 người, chung một máy, không cần mạng.",
+    "es": "Juego del impostor con palabras y preguntas: juega con amigos en un teléfono.",
+    "pt": "Jogo do impostor com palavras e perguntas para jogar com amigos em um celular.",
+    "id": "Game impostor kata offline untuk 3 sampai 20 teman: tebak kata dalam satu HP."
+   },
+   "icon": "assets/whospy-icon.webp",
+   "iconV": "7f7a1a64"
+  },
   {
    "slug": "pick-one",
    "pkg": "com.tien.pickone",
