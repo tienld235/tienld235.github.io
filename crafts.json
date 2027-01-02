@@ -1,7 +1,23 @@
 {
- "v": 202701022147,
- "hash": "07ec6f99c08c",
+ "v": 202701022351,
+ "hash": "8bdd4560f38d",
  "apps": [
+  {
+   "slug": "grannysquarenook",
+   "pkg": "com.tien.grannysquarenook",
+   "title": "Granny Square Nook",
+   "tagline": {
+    "en": "Crochet granny squares round by round and plan a blanket",
+    "vi": "Móc ô granny từng vòng một, xếp và tính cả tấm chăn",
+    "es": "Cuadrados de crochet vuelta a vuelta y mantas a medida",
+    "pt": "Quadradinhos de crochê passo a passo e mantas completas",
+    "id": "Granny square putaran demi putaran, lengkap dengan selimut",
+    "de": "Granny Squares Runde für Runde häkeln und Decken planen",
+    "fr": "Carrés granny au crochet tour par tour, plaids à composer"
+   },
+   "icon": "assets/grannysquarenook-icon.webp",
+   "iconV": "349ddac4"
+  },
   {
    "slug": "braceletpix",
    "pkg": "com.tien.braceletpix",
